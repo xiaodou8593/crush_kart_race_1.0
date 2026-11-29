@@ -6,6 +6,7 @@ function ckr_gliders:_init
 function ckr_mobs:_init
 function ckr_utils:_init
 function ckr_player:_init
+function ckr_items:_init
 function ckr_vehicles:_init
 function vve_tutor:_init
 

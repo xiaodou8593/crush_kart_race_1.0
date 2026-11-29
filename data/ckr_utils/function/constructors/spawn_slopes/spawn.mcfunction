@@ -13,5 +13,6 @@ tag @e[tag=result,limit=1] add tmp
 $function $(module_prefix)_update_display
 item replace entity @e[tag=result,limit=1] container.0 with minecraft:glass
 tag @e[tag=result,limit=1] add vp_instance
+tag @e[tag=result,limit=1] add ckr_road_display
 data modify entity @e[tag=tmp,limit=1] data.display_uuid set from entity @e[tag=result,limit=1] UUID
 tag @e[tag=tmp,limit=1] remove tmp

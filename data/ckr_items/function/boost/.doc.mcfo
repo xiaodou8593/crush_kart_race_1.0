@@ -1,0 +1,9 @@
+#ckr_items:boost/doc.mcfo
+
+# boost临时对象
+_this:{
+	price:<price,int>,
+	unbuy:<unbuy,int>,
+	trigger_func:[storage ckr_items:io trigger_func,String],
+	buy_success_func:[storage ckr_items:io buy_success_func,String]
+}

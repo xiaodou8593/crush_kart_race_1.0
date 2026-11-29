@@ -1,0 +1,10 @@
+#ckr_items:bolt/doc.mcfo
+
+# bolt临时对象
+_this:{
+	price:<price,int>,
+	unbuy:<unbuy,int>,
+	use_cnt:<use_cnt,int>,
+	main_func:[storage ckr_items:io main_func,String],
+	buy_success_func:[storage ckr_items:io buy_success_func,String]
+}

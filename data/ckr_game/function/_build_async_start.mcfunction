@@ -33,6 +33,8 @@ execute store result storage vp_core:io input.field_size int 1 run scoreboard pl
 execute store result storage vp_core:io input.field_height int 1 run scoreboard players add temp_height int 1
 data modify storage vp_core:io input.field_center set from storage vp_core:io field_center
 function vp_core:constructors/area_clear/_new
+tag @e[tag=result,limit=1] add speed_2x
+tag @e[tag=result,limit=1] add speed_4x
 
 # 生成spawn_planes构造器
 data modify storage ckr_utils:io input set from storage ckr_utils:class spawn_planes_plate
@@ -97,6 +99,7 @@ function ckr_utils:constructors/spawn_vehicles/_new
 # 生成iter_vehicles构造器
 data modify storage ckr_utils:io input set from storage ckr_utils:class iter_vehicles_plate
 function ckr_utils:constructors/iter_vehicles/_new
+tag @e[tag=result,limit=1] add speed_2x
 
 # 生成vehicle_setup构造器
 data modify storage vp_core:io input set from storage ckr_utils:class vehicle_setup_plate

@@ -24,6 +24,9 @@ execute as @e[tag=ckr_mobs_update] run function ckr_mobs:generic/main_update
 # 玩家低频函数
 execute as @a[tag=vp_gamer,scores={vp_modular=0}] run function ckr_player:main_low
 
+# 闪电箭入口
+execute as @e[type=minecraft:arrow,tag=ckr_bolt_arrow] run function ckr_items:bolt/arrow/main
+
 # 获取玩家人数
 execute store result score temp_cnt int if entity @a[tag=vp_gamer]
 

@@ -1,0 +1,10 @@
+#ckr_items:heal/doc.mcfo
+
+# heal临时对象
+_this:{
+	price:<price,int>,
+	unbuy:<unbuy,int>,
+	trigger_func:[storage ckr_items:io trigger_func,String],
+	main_slow_func:[storage ckr_items:io main_slow_func,String],
+	buy_success_func:[storage ckr_items:io buy_success_func,String]
+}

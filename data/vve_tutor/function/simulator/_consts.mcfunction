@@ -5,8 +5,8 @@
 function vve:_consts
 
 # 手动设置常量
-scoreboard players set vve_grab_friction int 9600
-scoreboard players set vve_solid_friction int 9600
+scoreboard players set vve_grab_friction int 9300
+scoreboard players set vve_solid_friction int 9300
 scoreboard players set vve_grab_friction_tan int 9600
 scoreboard players set vve_solid_friction_tan int 9600
 # 使用函数y=1/(x+1)对比例x进行映射后得到的值

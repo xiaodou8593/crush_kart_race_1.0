@@ -26,7 +26,8 @@ execute if score surface int matches 1 as 0-0-0-0-0 run function vve:vehicle/_re
 execute if score surface int matches 0 if score shift_cnt int matches 0 if score grab_layer_response int matches 3.. if score grab_layer_receiver_v_norm int < grab_layer_regular_v int as 0-0-0-0-0 run function vve:object/_regular
 # 飞行姿态控制
 execute if entity @s[tag=ckr_gliding] on passengers if entity @s[type=minecraft:item_display] run function ckr_gliders:default/main
-function vve:object/_apply_friction
+function vve:vehicle/_apply_friction_side
+#function vve:object/_apply_friction
 # 按键控制
 execute on passengers if entity @s[type=minecraft:interaction] run function vve_tutor:blue_car/control/get_signal
 execute if entity @s[tag=vve_surface] run function vve_tutor:blue_car/control/main_surface

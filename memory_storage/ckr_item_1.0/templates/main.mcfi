@@ -1,0 +1,5 @@
+#$(module_prefix)main
+# 主程序
+# 输入storage $(project_name):io this_item
+# 传入玩家为执行者
+

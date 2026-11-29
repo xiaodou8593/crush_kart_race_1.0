@@ -1,0 +1,7 @@
+#$(module_prefix)_buy_success
+# 购买成功行为
+# 输入storage $(project_name):io this_item
+# 传入玩家为执行者
+
+data modify storage $(project_name):io this_item.id set value "minecraft:glistering_melon_slice"
+data modify storage $(project_name):io this_item.components."minecraft:custom_name" set value {"text":"瞬间治疗","color":"red","bold":true}

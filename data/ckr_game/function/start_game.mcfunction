@@ -21,3 +21,6 @@ scoreboard players set game_timer int 80
 # 进入物品栏iframe ui
 data modify storage iframe:io input set value "ckr_player:guis/default"
 execute as @a[tag=vp_gamer] run function iframe:_enter
+
+# 设定普通槽位随机道具
+execute as @a[tag=vp_gamer] run function ckr_player:guis/default/_setup_shop

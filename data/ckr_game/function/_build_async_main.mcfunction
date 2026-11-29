@@ -12,6 +12,9 @@ function ckr_game:_push
 
 # 调用构造器
 execute as @e[tag=vp_constructor,tag=running] run function module_control:_call_method {path:"main"}
+execute as @e[tag=vp_constructor,tag=running,tag=speed_2x] run function module_control:_call_method {path:"main"}
+execute as @e[tag=vp_constructor,tag=running,tag=speed_4x] run function module_control:_call_method {path:"main"}
+execute as @e[tag=vp_constructor,tag=running,tag=speed_4x] run function module_control:_call_method {path:"main"}
 # 临时对象出栈
 function ckr_game:_pop
 # 构造器是否还在运行
@@ -29,5 +32,9 @@ execute as @e[tag=vp_constructor,tag=spawn_vehicles] run return run tag @s add r
 execute as @e[tag=vp_constructor,tag=iter_vehicles] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=vehicle_setup] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=player_setup] run return run tag @s add running
+# 刷怪区铺设光源方块
+scoreboard players set inp int 5
+data modify storage ckr_utils:io input set value "minecraft:light"
+execute as @e[tag=ckr_utils_pool_area,tag=vp_instance] run function ckr_utils:pool_area/_place_light_as
 # 构造完成
 data modify storage vp_core:io game_state set value "prepare done"
