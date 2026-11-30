@@ -11,6 +11,10 @@ execute as @e[tag=ckr_utils_wall_area] run function ckr_utils:wall_area/_delete_
 execute as @e[tag=ckr_utils_wall_area] run function ckr_utils:wall_area/_del
 execute as @e[tag=ckr_utils_pool_area] run function ckr_utils:pool_area/_delete_display_as
 execute as @e[tag=ckr_utils_pool_area] run function ckr_utils:pool_area/_del
+execute as @e[tag=ckr_utils_strip_area] run function ckr_utils:strip_area/_del
+execute as @e[tag=ckr_utils_strip_area_display] run function math:visual_plane/_del
+execute as @e[tag=ckr_deco] run function module_control:_call_method {path:"_delete_display_as"}
+execute as @e[tag=ckr_deco] run function module_control:_call_method {path:"_del"}
 
 # 缓存输入赛道
 data modify storage ckr_utils:io temp_track set from storage ckr_utils:io input
@@ -63,6 +67,15 @@ data modify storage ckr_utils:io list_pools set from storage ckr_utils:io input.
 execute store result score pools_cnt int run data get storage ckr_utils:io list_pools
 function ckr_utils:constructors/spawn_pools/_start
 function ckr_utils:constructors/spawn_pools/_iter_all
+tag @e[tag=vp_instance] remove vp_instance
+
+data modify storage ckr_utils:io input set from storage ckr_utils:io temp_track
+# 调用装饰物构造器
+scoreboard players set vp_progress int 0
+data modify storage ckr_utils:io list_decos set from storage ckr_utils:io input.deco_plates
+execute store result score decos_cnt int run data get storage ckr_utils:io list_decos
+function ckr_utils:constructors/spawn_decos/_start
+function ckr_utils:constructors/spawn_decos/_iter_all
 tag @e[tag=vp_instance] remove vp_instance
 
 function iframe:player_space/_get

@@ -1,0 +1,8 @@
+#ckr_decos:tree_1/doc.mcfo
+
+# tree_1临时对象
+_this:{
+	coord:{
+		<x,int,1w>,<y,int,1w>,<z,int,1w>
+	}
+}

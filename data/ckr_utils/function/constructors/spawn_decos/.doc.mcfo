@@ -1,0 +1,9 @@
+#ckr_utils:constructors/spawn_decos/doc.mcfo
+
+# spawn_decos临时对象
+_this:{
+	progress:<vp_progress,int>,
+	list_decos:[storage ckr_utils:io list_decos],
+	decos_cnt:<decos_cnt,int,1>,
+	field_center:[storage vp_core:io field_center,ListDouble,3]
+}
