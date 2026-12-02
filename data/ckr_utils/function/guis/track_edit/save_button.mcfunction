@@ -1,7 +1,7 @@
 #ckr_utils:guis/track_edit/save_button
 # ckr_utils:guis/track_edit/main调用
 
-data modify storage ckr_utils:io temp set value {slope_plates:[],plane_plates:[],wall_plates:[],pool_plates:[],deco_plates}
+data modify storage ckr_utils:io temp set value {slope_plates:[],plane_plates:[],wall_plates:[],pool_plates:[],deco_plates:[]}
 execute if entity @e[tag=ckr_slope,tag=!tmp,limit=1] run function ckr_utils:guis/track_edit/append_slope
 execute if entity @e[tag=ckr_plane,tag=!tmp,limit=1] run function ckr_utils:guis/track_edit/append_plane
 execute if entity @e[tag=ckr_utils_wall_area,tag=!tmp,limit=1] run function ckr_utils:guis/track_edit/append_wall
