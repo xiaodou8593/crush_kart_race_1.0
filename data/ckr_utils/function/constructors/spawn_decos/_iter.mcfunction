@@ -4,7 +4,7 @@
 
 execute unless data storage ckr_utils:io list_decos[0] run return run scoreboard players set vp_progress int 100
 data modify storage ckr_decos:io input set from storage ckr_utils:io list_decos[0]
-data remove storage ckr_decos:io list_decos[0]
+data remove storage ckr_utils:io list_decos[0]
 
 # 实例化装饰物
 function ckr_decos:_call_new with storage ckr_decos:io input

@@ -1,6 +1,8 @@
 #ckr_utils:guis/track_edit/exit
 # ckr_utils:guis/track_edit/main调用
 
+gamerule max_command_forks 2147483647
+
 # 清理所有地形建模实体
 kill @e[tag=ckr_slope]
 kill @e[tag=ckr_plane]

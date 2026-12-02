@@ -2,7 +2,7 @@
 # ckr_utils:guis/deco_edit/main调用
 
 # 读入数据
-data modify storage math:io xyz set from entity @e[tag=ckr_tree_1_point,limit=1]
+data modify storage math:io xyz set from entity @e[tag=ckr_tree_1_point,limit=1] Pos
 execute store result score x int run data get storage math:io xyz[0] 10000
 execute store result score y int run data get storage math:io xyz[1] 10000
 execute store result score z int run data get storage math:io xyz[2] 10000

@@ -7,3 +7,7 @@ execute store result storage math:io xyz[1] double 0.0001 run scoreboard players
 execute store result storage math:io xyz[2] double 0.0001 run scoreboard players get z int
 data modify entity @s Pos set from storage math:io xyz
 execute at @s run function ckr_utils:_delete_tree
+execute at @s run fill ~-1 ~-1 ~-1 ~1 ~-1 ~1 air
+
+# 区块安全
+tp @s 0 0 0

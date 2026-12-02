@@ -14,3 +14,29 @@ execute positioned ~ ~-1 ~ run function ckr_utils:_delete_tree
 execute positioned ~ ~1 ~ run function ckr_utils:_delete_tree
 execute positioned ~ ~ ~-1 run function ckr_utils:_delete_tree
 execute positioned ~ ~ ~1 run function ckr_utils:_delete_tree
+
+# 斜对角继续搜索
+execute positioned ~-1 ~-1 ~ run function ckr_utils:_delete_tree
+execute positioned ~1 ~-1 ~ run function ckr_utils:_delete_tree
+execute positioned ~-1 ~1 ~ run function ckr_utils:_delete_tree
+execute positioned ~1 ~1 ~ run function ckr_utils:_delete_tree
+
+execute positioned ~-1 ~ ~-1 run function ckr_utils:_delete_tree
+execute positioned ~1 ~ ~-1 run function ckr_utils:_delete_tree
+execute positioned ~-1 ~ ~1 run function ckr_utils:_delete_tree
+execute positioned ~1 ~ ~1 run function ckr_utils:_delete_tree
+
+execute positioned ~ ~-1 ~-1 run function ckr_utils:_delete_tree
+execute positioned ~ ~1 ~-1 run function ckr_utils:_delete_tree
+execute positioned ~ ~-1 ~1 run function ckr_utils:_delete_tree
+execute positioned ~ ~1 ~1 run function ckr_utils:_delete_tree
+
+# 体对角继续搜索
+execute positioned ~-1 ~-1 ~-1 run function ckr_utils:_delete_tree
+execute positioned ~-1 ~-1 ~1 run function ckr_utils:_delete_tree
+execute positioned ~-1 ~1 ~-1 run function ckr_utils:_delete_tree
+execute positioned ~-1 ~1 ~1 run function ckr_utils:_delete_tree
+execute positioned ~1 ~-1 ~-1 run function ckr_utils:_delete_tree
+execute positioned ~1 ~-1 ~1 run function ckr_utils:_delete_tree
+execute positioned ~1 ~1 ~-1 run function ckr_utils:_delete_tree
+execute positioned ~1 ~1 ~1 run function ckr_utils:_delete_tree
