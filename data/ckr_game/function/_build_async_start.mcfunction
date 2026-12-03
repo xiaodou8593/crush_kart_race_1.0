@@ -20,18 +20,22 @@ execute store result score plane_y int run data get storage ckr_game:io list_tra
 data modify storage vp_core:io input set from storage vp_core:class chunk_loader_plate
 execute store result score temp_size int run data get storage vp_core:io field_size
 execute store result score temp_height int run data get storage vp_core:io field_height
-execute store result storage vp_core:io input.field_size int 1 run scoreboard players add temp_size int 1
-execute store result storage vp_core:io input.field_height int 1 run scoreboard players add temp_height int 1
+execute store result score temp_y int run data get storage vp_core:io field_center[1]
+execute store result storage vp_core:io input.field_size int 1 run scoreboard players add temp_size int 2
+execute store result storage vp_core:io input.field_height int 1 run scoreboard players add temp_height int 2
 data modify storage vp_core:io input.field_center set from storage vp_core:io field_center
+execute store result storage vp_core:io input.field_center[1] double 1 run scoreboard players remove temp_y int 20
 function vp_core:constructors/chunk_loader/_new
 
 # 生成area_clear构造器
 data modify storage vp_core:io input set from storage vp_core:class area_clear_plate
 execute store result score temp_size int run data get storage vp_core:io field_size
 execute store result score temp_height int run data get storage vp_core:io field_height
-execute store result storage vp_core:io input.field_size int 1 run scoreboard players add temp_size int 1
-execute store result storage vp_core:io input.field_height int 1 run scoreboard players add temp_height int 1
+execute store result score temp_y int run data get storage vp_core:io field_center[1]
+execute store result storage vp_core:io input.field_size int 1 run scoreboard players add temp_size int 2
+execute store result storage vp_core:io input.field_height int 1 run scoreboard players add temp_height int 2
 data modify storage vp_core:io input.field_center set from storage vp_core:io field_center
+execute store result storage vp_core:io input.field_center[1] double 1 run scoreboard players remove temp_y int 20
 function vp_core:constructors/area_clear/_new
 tag @e[tag=result,limit=1] add speed_2x
 tag @e[tag=result,limit=1] add speed_4x
@@ -109,6 +113,16 @@ function ckr_utils:constructors/vehicle_setup/_new
 data modify storage vp_core:io input set from storage vp_core:class player_setup_plate
 data modify storage vp_core:io input.player_set_func set value "ckr_game:_set_player"
 function vp_core:constructors/player_setup/_new
+
+# 生成spawn_decos构造器
+data modify storage ckr_utils:io input set from storage ckr_utils:class spawn_decos_plate
+data modify storage ckr_utils:io input.list_decos set from storage ckr_game:io list_tracks[0].deco_plates
+execute store result storage ckr_utils:io input.decos_cnt int 1 run data get storage ckr_utils:io input.list_decos
+data modify storage ckr_utils:io input.field_center set from storage vp_core:io field_center
+function ckr_utils:constructors/spawn_decos/_new
+execute unless data storage ckr_utils:io input.list_decos[0] run kill @e[tag=result,limit=1]
+tag @e[tag=result,limit=1] add speed_2x
+tag @e[tag=result,limit=1] add speed_4x
 
 # 转动赛道列表
 function ckr_game:_next_track

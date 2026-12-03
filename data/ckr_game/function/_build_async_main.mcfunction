@@ -32,6 +32,7 @@ execute as @e[tag=vp_constructor,tag=spawn_vehicles] run return run tag @s add r
 execute as @e[tag=vp_constructor,tag=iter_vehicles] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=vehicle_setup] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=player_setup] run return run tag @s add running
+execute as @e[tag=vp_constructor,tag=spawn_decos] run return run tag @s add running
 # 刷怪区铺设光源方块
 scoreboard players set inp int 5
 data modify storage ckr_utils:io input set value "minecraft:light"
