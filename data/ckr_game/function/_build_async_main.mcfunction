@@ -23,6 +23,7 @@ execute if score temp_cnt int matches 1.. run return fail
 # 构造器时序
 execute as @e[tag=vp_constructor,tag=chunk_loader] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=area_clear] run return run tag @s add running
+execute as @e[tag=vp_constructor,tag=spawn_decos] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=spawn_planes] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=spawn_slopes] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=spawn_strips] run return run tag @s add running
@@ -32,7 +33,8 @@ execute as @e[tag=vp_constructor,tag=spawn_vehicles] run return run tag @s add r
 execute as @e[tag=vp_constructor,tag=iter_vehicles] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=vehicle_setup] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=player_setup] run return run tag @s add running
-execute as @e[tag=vp_constructor,tag=spawn_decos] run return run tag @s add running
+# 删除装饰实例实体
+kill @e[tag=ckr_deco]
 # 刷怪区铺设光源方块
 scoreboard players set inp int 5
 data modify storage ckr_utils:io input set value "minecraft:light"

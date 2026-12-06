@@ -1,6 +1,9 @@
 #ckr_game:counting_down
 # ckr_game:main调用
 
+# 防止玩家下车
+execute as @e[tag=ckr_vehicle,tag=vp_instance,predicate=!ckr_vehicles:_player_on] run function ckr_vehicles:_drag_back
+
 execute store result score temp_div int store result score temp_mod int run scoreboard players remove game_timer int 1
 scoreboard players operation temp_mod int %= 20 int
 scoreboard players operation temp_div int /= 20 int

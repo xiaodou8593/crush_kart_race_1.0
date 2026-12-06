@@ -11,7 +11,8 @@ execute store result storage ckr_decos:io x int 1 run data get storage math:io x
 execute store result storage ckr_decos:io y int 1 run data get storage math:io xyz[1]
 execute store result storage ckr_decos:io z int 1 run data get storage math:io xyz[2]
 # 该位置已访问则提前返回
-execute if function ckr_decos:tree_light_visited run return fail
+execute store result score res int run function ckr_decos:tree_light_visited with storage ckr_decos:io {}
+execute if score res int matches 1 run return fail
 # 标记该位置已访问
 function ckr_decos:tree_light_vis with storage ckr_decos:io {}
 

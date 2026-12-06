@@ -1,6 +1,9 @@
 #ckr_game:start_game
 # ckr_game:main调用
 
+# 设置待发放绿宝石
+scoreboard players set ckr_emerald_reward int 10
+
 # 设置游戏开始
 gamerule mob_griefing false
 gamerule mob_drops false

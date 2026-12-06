@@ -28,6 +28,8 @@ execute store result storage marker_control:io result.last_index int 1 run score
 # 增加圈数
 execute store result score temp_cnt int run data get storage marker_control:io result.laps
 execute if score temp_e int > 0 int if score temp_e int <= temp_d int store result storage marker_control:io result.laps int 1 run scoreboard players add temp_cnt int 1
+# 圈数满
+execute if score temp_cnt int = ckr_laps_total int run function ckr_utils:strip_area/funcs/finish_line
 
 function marker_control:data/_store
 

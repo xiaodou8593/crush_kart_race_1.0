@@ -1,0 +1,8 @@
+#ckr_utils:total_time/doc.mcfo
+
+# total_time临时对象
+_this:{
+	<minutes,int>,
+	<seconds,int>,
+	<ticks,int>
+}

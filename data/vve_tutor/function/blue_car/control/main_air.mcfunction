@@ -2,7 +2,7 @@
 # vve_tutor:blue_car/main_c调用
 
 # 爆炸状态不可操控
-execute if entity @s[tag=ckr_vehicle_exploding] run return fail
+execute if entity @s[tag=ckr_vehicle_exploding] run function vve:vehicle/_input_zero
 
 scoreboard players set inp int 0
 execute if score input_w int matches 0 if score input_s int matches 0 run function vve:vehicle/engine/_set_power

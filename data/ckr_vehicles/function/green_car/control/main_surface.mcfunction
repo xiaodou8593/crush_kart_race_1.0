@@ -2,7 +2,7 @@
 # ckr_vehicles:green_car/main_c调用
 
 # 爆炸状态不可操控
-execute if entity @s[tag=ckr_vehicle_exploding] run return fail
+execute if entity @s[tag=ckr_vehicle_exploding] run function vve:vehicle/_input_zero
 
 # 空格键等价于S键
 scoreboard players operation input_s int > input_space int

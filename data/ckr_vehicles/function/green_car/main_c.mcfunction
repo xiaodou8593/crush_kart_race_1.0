@@ -38,7 +38,8 @@ execute if entity @s[tag=!vve_surface] run function ckr_vehicles:green_car/contr
 # 发动机引擎
 #scoreboard players set res int 1
 #execute if score target_power int matches 0 if score damp_v int matches 0 run scoreboard players set res int 0
-execute unless score target_power int matches 0 run function vve:vehicle/engine_v/main_greedy
+#execute unless score target_power int matches 0 run function vve:vehicle/engine_v/main_greedy
+execute unless score target_power int matches 0 as 0-0-0-0-0 run function vve:vehicle/engine_v/main_horizontal
 # 运动同步
 function ckr_vehicles:_sync_motion
 function ckr_vehicles:green_car/_store

@@ -15,6 +15,12 @@ function vve_tutor:simulator/_stop
 # 设置虚空线
 #scoreboard players set plane_y int -500000
 execute store result score plane_y int run data get storage ckr_game:io list_tracks[0].plane_y 10000
+# 设置总圈数
+execute store result score ckr_laps_total int run data get storage ckr_game:io list_tracks[0].laps_total
+# 设置圈数满是否不结束游戏
+scoreboard players set ckr_no_limit int 0
+# 设置超时限制
+execute store result score ckr_max_time int run data get storage ckr_game:io list_tracks[0].max_time
 
 # 生成chunk_loader构造器
 data modify storage vp_core:io input set from storage vp_core:class chunk_loader_plate

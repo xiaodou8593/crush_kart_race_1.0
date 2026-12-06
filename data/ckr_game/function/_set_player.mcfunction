@@ -21,3 +21,4 @@ tag @e[tag=tmp] remove tmp
 # 获取bossbar并更新
 function ckr_player:bossbar/_pull
 tag @s add ckr_ui_update
+function ckr_player:_update_ui
