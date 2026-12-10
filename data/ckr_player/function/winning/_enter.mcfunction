@@ -6,7 +6,7 @@ scoreboard players set @s ckr_player_winning 20
 tag @s add ckr_player_winning
 
 # 播放title
-title @s title {"text":"Victor","color":"gold","bold":true}
+title @s title {"text":"Victory","color":"gold","bold":true}
 
 # 计算成绩
 scoreboard players operation inp int = game_timer int

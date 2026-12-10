@@ -1,0 +1,7 @@
+#ckr_player:race_result_list/doc.mcfo
+
+# race_result_list临时对象
+_this:{
+	list:[storage ckr_player:io race_result_list,ListCompound],
+	list_sorted:[storage ckr_player:io race_result_list_sorted]
+}

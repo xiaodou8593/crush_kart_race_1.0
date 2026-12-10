@@ -1,0 +1,8 @@
+#ckr_player:race_result/doc.mcfo
+
+# race_result临时对象
+_this:{
+	player_uuid:[storage ckr_player:io uuid],
+	vehicle_prefix:[storage ckr_player:io vehicle_prefix],
+	total_ticks:<total_ticks,int>
+}

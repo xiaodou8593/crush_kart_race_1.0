@@ -11,3 +11,4 @@ scoreboard objectives add ckr_player_tle dummy
 scoreboard objectives add ckr_invulnerable dummy
 
 function ckr_player:bossbar/init
+function ckr_player:race_result_list/init
