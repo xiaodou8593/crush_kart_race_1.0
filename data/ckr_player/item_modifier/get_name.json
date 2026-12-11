@@ -1,0 +1,8 @@
+{
+	"type":"set_lore",
+	"entity":"this",
+	"lore":[
+		{"selector":"@s"}
+	],
+	"mode":"replace_all"
+}
