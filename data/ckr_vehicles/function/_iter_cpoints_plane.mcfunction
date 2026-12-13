@@ -157,7 +157,7 @@ execute if score grab_layer_response int matches 1 run scoreboard players operat
 scoreboard players operation friction_receiver_response int < friction_response int
 execute if score shift_response int matches 1 run function vve:vehicle/_receive_shift_s
 execute if score impulse_response int matches 1 run function vve:object/_dec_impulse
-scoreboard players operation surface int > surface_response int
+#scoreboard players operation surface int > surface_response int
 
 # 偏移距离乘2
 scoreboard players operation sstemp_ix int *= 2 int
@@ -194,7 +194,7 @@ execute if score grab_layer_response int matches 1 run scoreboard players operat
 scoreboard players operation friction_receiver_response int < friction_response int
 execute if score shift_response int matches 1 run function vve:vehicle/_receive_shift_s
 execute if score impulse_response int matches 1 run function vve:object/_dec_impulse
-scoreboard players operation surface int > surface_response int
+#scoreboard players operation surface int > surface_response int
 
 # 顶点3介质探测
 scoreboard players operation c_vx int -= sstemp_rx int
@@ -211,7 +211,7 @@ execute if score grab_layer_response int matches 1 run scoreboard players operat
 scoreboard players operation friction_receiver_response int < friction_response int
 execute if score shift_response int matches 1 run function vve:vehicle/_receive_shift_s
 execute if score impulse_response int matches 1 run function vve:object/_dec_impulse
-scoreboard players operation surface int > surface_response int
+#scoreboard players operation surface int > surface_response int
 
 # 顶点4介质探测
 scoreboard players operation c_vx int += sstemp_tx int
@@ -228,7 +228,7 @@ execute if score grab_layer_response int matches 1 run scoreboard players operat
 scoreboard players operation friction_receiver_response int < friction_response int
 execute if score shift_response int matches 1 run function vve:vehicle/_receive_shift_s
 execute if score impulse_response int matches 1 run function vve:object/_dec_impulse
-scoreboard players operation surface int > surface_response int
+#scoreboard players operation surface int > surface_response int
 
 # 顶点5介质探测
 scoreboard players operation c_vx int -= sstemp_sx int

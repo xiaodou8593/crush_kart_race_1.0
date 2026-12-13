@@ -1,0 +1,6 @@
+#ckr_vehicles:heavy_car/test/inter_bounce/end
+
+execute as @e[tag=math_marker,limit=1] run function vve:test_coord/_topos
+execute at @e[tag=math_marker,limit=1] run fill ~-3 ~-1 ~-2 ~3 ~-1 ~2 air
+
+execute as @e[tag=ckr_vehicles_heavy_car,tag=test] run function ckr_vehicles:heavy_car/_del

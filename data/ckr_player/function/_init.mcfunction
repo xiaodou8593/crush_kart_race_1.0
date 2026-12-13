@@ -1,6 +1,10 @@
 #ckr_player:_init
 # 初始化ckr_player包
 
+# 排行榜查看命令
+scoreboard objectives add ckr_stats trigger
+scoreboard objectives add ckr_stats_self trigger
+
 # 胜利计时
 scoreboard objectives add ckr_player_winning dummy
 

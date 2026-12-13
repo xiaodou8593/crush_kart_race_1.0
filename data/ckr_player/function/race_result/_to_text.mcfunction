@@ -7,6 +7,7 @@
 data modify entity 0-0-0-0-1 Thrower set from storage ckr_player:io uuid
 execute as 0-0-0-0-1 on origin run function ckr_player:_get_name_text
 data modify storage ckr_player:io result."extra" set value [{"text":" "}]
+data modify storage ckr_player:io result."color" set value "white"
 
 # 载具名
 function ckr_player:race_result/append_vehicle_name with storage ckr_player:io {}

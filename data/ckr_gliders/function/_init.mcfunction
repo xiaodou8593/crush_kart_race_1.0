@@ -3,3 +3,4 @@
 
 function ckr_gliders:default/init
 function ckr_gliders:glassier/init
+function ckr_gliders:chenyu/init

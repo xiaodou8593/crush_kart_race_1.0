@@ -1,6 +1,8 @@
 #ckr_game:_init
 # 初始化ckr_game模块
 
+function trigger_control:_init
+
 # 初始化其它命名空间
 function ckr_gliders:_init
 function ckr_mobs:_init

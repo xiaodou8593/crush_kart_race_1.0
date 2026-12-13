@@ -2,7 +2,7 @@
 # ckr_vehicles:green_car/main_c调用
 
 scoreboard players operation inp int = temp_max int
-execute store result score res int run random value 400..600 ckr_mobs:damage_rand
+execute store result score res int run random value 300..580 ckr_mobs:damage_rand
 scoreboard players operation inp int /= res int
 
 data modify storage ckr_mobs:io input_uuid set from entity @s UUID

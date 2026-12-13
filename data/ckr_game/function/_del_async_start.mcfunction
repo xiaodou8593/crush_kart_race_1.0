@@ -11,3 +11,6 @@ data modify storage vp_core:io game_state set value "clearing"
 
 # 调用析构主程序
 schedule function ckr_game:_del_async_main 1t replace
+
+# 赛后允许玩家查询统计信息
+execute as @a run function ckr_player:_enable_trigger
