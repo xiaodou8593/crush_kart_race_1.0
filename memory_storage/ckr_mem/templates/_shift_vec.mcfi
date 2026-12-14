@@ -1,0 +1,4 @@
+#$(module_prefix)_shift_vec
+# 平移临时对象
+# 输入math:vec{...}
+

@@ -1,0 +1,6 @@
+#$(module_prefix)_update_display_as
+# 更新展示设置
+# 传入$(module_name)实例为执行者
+
+function $(module_prefix)_get
+function $(module_prefix)_update_display

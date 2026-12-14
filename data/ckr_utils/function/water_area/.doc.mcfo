@@ -1,0 +1,19 @@
+#ckr_utils:water_area/doc.mcfo
+
+# water_area临时对象
+_this:{
+	center:{
+		<x,int,1w>,
+		<y,int,1w>,
+		<z,int,1w>
+	},
+	inner_bound:{
+		<a_min,int,1w>,
+		<b_min,int,1w>
+	},
+	outer_bound:{
+		<a_max,int,1w>,
+		<b_max,int,1w>
+	},
+	height:<h,int,1w>
+}
