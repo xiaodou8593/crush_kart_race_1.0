@@ -20,16 +20,20 @@ scoreboard players set surface_response int 0
 # 获取区块坐标
 scoreboard players operation chunk_x int = c_x int
 scoreboard players operation chunk_z int = c_z int
-scoreboard players operation chunk_x int /= 10000 int
-scoreboard players operation chunk_z int /= 10000 int
-scoreboard players operation chunk_x int /= 16 int
-scoreboard players operation chunk_z int /= 16 int
+scoreboard players operation chunk_x int /= 160000 int
+scoreboard players operation chunk_z int /= 160000 int
 # 区块查询
 execute as @e[x=0,y=8,z=0,distance=..1,predicate=vve:match_chunk] run function vve:call_material
 execute if score material_response int matches 1.. run return fail
 
 # 墙介质
 execute if block ~ ~ ~ minecraft:barrier run return run function vve_tutor:barrier_wall
+
+# 水介质
+execute if block ~ ~ ~ minecraft:water run return run scoreboard players operation friction_response int = vve_water_friction int
+
+# 强制返回检查点介质
+execute if block ~ ~ ~ #ckr_vehicles:back as @e[tag=tmp,limit=1] run return run function ckr_vehicles:_respawn_async
 
 # 空气介质
 execute if score c_y int > plane_y int run return run scoreboard players operation friction_response int = vve_air_friction int
