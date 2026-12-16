@@ -1,0 +1,9 @@
+#ckr_utils:constructors/spawn_water/doc.mcfo
+
+# spawn_water临时对象
+_this:{
+	water_area_plate:[storage ckr_utils:io water_area_plate,Compound],
+	polyline:[storage math:io points,ListVoid],
+	constructor_state:[storage vp_core:io constructor_state],
+	progress:<vp_progress,int>
+}
