@@ -1,0 +1,28 @@
+{
+	"type":"mul",
+	"inputs":[
+		0.000001,
+		{
+			"type":"from_int",
+			"input":{
+				"type":"score",
+				"target":{
+					"type":"fixed",
+					"name":"stemp_val"
+				},
+				"score":"int"
+			}
+		},
+		{
+			"type":"from_int",
+			"input":{
+				"type":"score",
+				"target":{
+					"type":"fixed",
+					"name":"stemp_max"
+				},
+				"score":"int"
+			}
+		}
+	]
+}

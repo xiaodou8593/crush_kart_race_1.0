@@ -7,6 +7,10 @@ scoreboard players set 30000 int 30000
 scoreboard players set 40000 int 40000
 scoreboard players set 50000 int 50000
 
+# 伤害随机序列
+random reset ckr_utils:gen_rand 0 false true
+# 获取随机数: random value 0..2147483646 ckr_utils:gen_rand
+
 scoreboard objectives add ckr_vehicle_slot dummy
 
 data modify storage ckr_utils:io rec set value [{}]
