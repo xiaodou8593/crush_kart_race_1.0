@@ -19,3 +19,4 @@ execute store result score stemp_sz int run compute default float math:ellipse/_
 execute store result storage math:io xyz[0] double 0.0001 run scoreboard players operation stemp_sx int += x int
 execute store result storage math:io xyz[1] double 0.0001 run scoreboard players get y int
 execute store result storage math:io xyz[2] double 0.0001 run scoreboard players operation stemp_sz int += z int
+execute as 0-0-0-0-0 run function ckr_utils:constructors/spawn_water/dfs_start
