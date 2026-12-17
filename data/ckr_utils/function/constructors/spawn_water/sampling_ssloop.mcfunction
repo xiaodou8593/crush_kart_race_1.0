@@ -20,6 +20,8 @@ scoreboard players operation b int = b_max int
 # 计算外层椭圆距离
 execute store result score stemp_max int run compute default float math:ellipse/_calc_dist
 
+# 基础偏移
+scoreboard players add stemp_min int 20000
 # 至少留出两格距离给沙滩
 scoreboard players remove stemp_max int 20000
 scoreboard players operation stemp_max int > stemp_min int
