@@ -57,3 +57,10 @@ execute if score stemp_rz int matches 1 if score b_max int matches ..-1 run scor
 execute if score stemp_rz int matches 0 store result score a_max int run data get storage math:io xyz[2] 10000
 execute if score stemp_rz int matches 0 run scoreboard players operation a_max int -= z int
 execute if score stemp_rz int matches 0 if score a_max int matches ..-1 run scoreboard players operation a_max int *= -1 int
+
+# 读入第六个坐标
+tag @e[type=minecraft:shulker,limit=1,tag=] add tmp
+data modify storage math:io xyz set from entity @e[tag=tmp,limit=1] Pos
+kill @e[tag=tmp,limit=1]
+execute store result score h int run data get storage math:io xyz[1] 10000
+scoreboard players operation h int -= y int
