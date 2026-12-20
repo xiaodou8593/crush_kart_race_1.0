@@ -13,7 +13,11 @@ scoreboard players operation #ckr_utils:constructors/spawn_water/ module_id = re
 data modify storage ckr_utils:io water_area_plate set value {}
 data modify storage math:io points set value []
 data modify storage vp_core:io constructor_state set value 0b
+data modify storage ckr_utils:io dfs_pause_pos_list set value []
+data modify storage ckr_utils:io blossom_shore set value []
 
 scoreboard objectives add vp_progress dummy
+scoreboard objectives add fill_layer dummy
+scoreboard objectives add dfs_pause dummy
 
 function ckr_utils:constructors/spawn_water/_class

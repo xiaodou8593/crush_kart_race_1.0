@@ -39,5 +39,7 @@ kill @e[tag=ckr_deco]
 scoreboard players set inp int 5
 data modify storage ckr_utils:io input set value "minecraft:light"
 execute as @e[tag=ckr_utils_pool_area,tag=vp_instance] run function ckr_utils:pool_area/_place_light_as
+# 删除垃圾掉落物
+kill @e[type=minecraft:item,tag=]
 # 构造完成
 data modify storage vp_core:io game_state set value "prepare done"

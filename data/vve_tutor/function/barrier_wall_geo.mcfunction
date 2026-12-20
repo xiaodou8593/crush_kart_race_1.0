@@ -5,9 +5,6 @@ scoreboard players set nvec_x int 0
 scoreboard players set nvec_y int 0
 scoreboard players set nvec_z int 0
 
-# 考虑地面
-execute if score c_y int <= plane_y int run scoreboard players set nvec_y int 10000
-
 scoreboard players set sres int 0
 execute if block ~1 ~ ~ minecraft:magenta_stained_glass store result score sres int run scoreboard players set nvec_x int -10000
 execute if block ~-1 ~ ~ minecraft:magenta_stained_glass store result score sres int run scoreboard players set nvec_x int 10000

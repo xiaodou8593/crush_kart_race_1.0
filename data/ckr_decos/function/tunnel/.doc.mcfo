@@ -1,0 +1,14 @@
+#ckr_decos:tunnel/doc.mcfo
+
+# tunnel临时对象
+_this:{
+	coord:{
+		<x,int,1w>,
+		<y,int,1w>,
+		<z,int,1w>
+	},
+	rotation:<rotation,int,1>,
+	size:{
+		<l,int,1w>
+	}
+}

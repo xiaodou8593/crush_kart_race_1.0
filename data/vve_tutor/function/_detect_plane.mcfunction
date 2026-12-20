@@ -29,11 +29,14 @@ execute if score material_response int matches 1.. run return fail
 # 墙介质
 execute if block ~ ~ ~ minecraft:barrier run return run function vve_tutor:barrier_wall
 
+# 隧道介质
+execute if block ~ ~ ~ minecraft:basalt run return run function vve_tutor:tunnel_x
+
 # 水介质
-execute if block ~ ~ ~ minecraft:water run return run scoreboard players operation friction_response int = vve_water_friction int
+#execute if block ~ ~ ~ minecraft:water run return run scoreboard players operation friction_response int = vve_water_friction int
 
 # 强制返回检查点介质
-execute if block ~ ~ ~ #ckr_vehicles:back as @e[tag=tmp,limit=1] run return run function ckr_vehicles:_respawn_async
+#execute if block ~ ~ ~ #ckr_vehicles:back as @e[tag=tmp,limit=1] run return run function ckr_vehicles:_respawn_async
 
 # 空气介质
 execute if score c_y int > plane_y int run return run scoreboard players operation friction_response int = vve_air_friction int

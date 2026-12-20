@@ -16,4 +16,5 @@ execute if data storage vp_core:io {temp_state:"outer_sampling"} run function ck
 execute if data storage vp_core:io {temp_state:"outer_polyline"} run function ckr_utils:constructors/spawn_water/outer_polyline
 execute if data storage vp_core:io {temp_state:"beach"} run function ckr_utils:constructors/spawn_water/beach
 execute if data storage vp_core:io {temp_state:"outer_polyline_air"} run function ckr_utils:constructors/spawn_water/outer_polyline_air
+execute if data storage vp_core:io {temp_state:"blossom"} run function ckr_utils:constructors/spawn_water/blossom/tick
 execute if data storage vp_core:io {temp_state:"over"} run scoreboard players set vp_progress int 100

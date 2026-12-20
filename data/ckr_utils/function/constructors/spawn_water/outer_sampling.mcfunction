@@ -18,6 +18,9 @@ scoreboard players operation stemp_h int /= 10000 int
 scoreboard players operation stemp_h int *= 10000 int
 execute store result storage math:io xyz[1] double 0.0001 run scoreboard players operation stemp_h int += y int
 
+# 保存实际岸线，去除闭合折线重复的尾点。沙滩铺完后逆序消费，避免重算噪声。
+data modify storage ckr_utils:io blossom_shore set from storage math:io points
+data remove storage ckr_utils:io blossom_shore[-1]
 data modify storage math:io points set value []
 # 获取所有采样点
 scoreboard players set inp int 360

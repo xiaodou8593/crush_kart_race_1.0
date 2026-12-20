@@ -3,8 +3,6 @@
 
 # 设置构造进度
 scoreboard players set vp_progress int 40
-# 下一刻跳转到polyline_stone状态
-data modify storage vp_core:io constructor_state set value "polyline_stone"
 
 data modify storage ckr_utils:io input set from storage ckr_utils:io water_area_plate
 function ckr_utils:water_area/_proj
@@ -27,6 +25,11 @@ execute store result storage math:io xyz[0] double 0.0001 run scoreboard players
 execute store result storage math:io xyz[2] double 0.0001 run scoreboard players get stemp_z int
 execute store result storage ckr_utils:io sx double 0.0001 run scoreboard players get stemp_sx int
 execute store result storage ckr_utils:io sz double 0.0001 run scoreboard players get stemp_sz int
-迭代y坐标
-scoreboard players set loop int 0
-execute if score loop int < h int run as 0-0-0-0-0 function ckr_utils:constructors/spawn_water/center_rec_water_loop
+# 迭代y坐标
+scoreboard players operation loop int = fill_layer int
+execute if score loop int <= h int as 0-0-0-0-0 run function ckr_utils:constructors/spawn_water/center_rec_water_loop
+scoreboard players operation fill_layer int = loop int
+
+execute if score fill_layer int <= h int run return fail
+# 下一刻跳转到polyline_stone状态
+data modify storage vp_core:io constructor_state set value "polyline_stone"

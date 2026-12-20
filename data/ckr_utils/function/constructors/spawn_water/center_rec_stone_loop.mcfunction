@@ -7,4 +7,4 @@ data modify entity @s Pos set from storage math:io xyz
 execute at @s run function ckr_utils:constructors/spawn_water/center_rec_stone_macro with storage ckr_utils:io {}
 
 scoreboard players add loop int 10000
-execute if score loop int < h int run function ckr_utils:constructors/spawn_water/center_rec_stone_loop
+#execute if score loop int <= h int run function ckr_utils:constructors/spawn_water/center_rec_stone_loop

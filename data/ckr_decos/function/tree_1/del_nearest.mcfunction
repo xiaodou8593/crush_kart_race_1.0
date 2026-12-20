@@ -1,5 +1,6 @@
 #ckr_decos:tree_1/del_nearest
 # ckr_decos:tree_1/_del_nearest调用
+# ckr_decos:tunnel/_del_nearest调用
 
 scoreboard players operation vec_x int = @s x
 scoreboard players operation vec_y int = @s y

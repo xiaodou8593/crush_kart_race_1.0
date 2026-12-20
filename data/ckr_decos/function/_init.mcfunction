@@ -2,3 +2,5 @@
 # 初始化ckr_decos包
 
 function ckr_decos:tree_1/init
+function ckr_decos:tunnel/init
+function ckr_decos:torch/init

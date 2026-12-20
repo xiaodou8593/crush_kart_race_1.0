@@ -26,6 +26,27 @@ item replace entity @s hotbar.0 with minecraft:shulker_spawn_egg[\
 	}\
 ]
 
+item replace entity @s hotbar.1 with minecraft:shulker_spawn_egg[\
+	minecraft:entity_data={\
+		id:"minecraft:shulker",\
+		NoAI:1b,\
+		Silent:1b,\
+		Color:9b,\
+		Tags:["ckr_tunnel_point"],\
+		CustomName:"tunnel_point",\
+		CustomNameVisible:1b,\
+		DeathLootTable:""\
+	},\
+	minecraft:custom_name={\
+		text:"tunnel_point",\
+		color:"red"\
+	},\
+	minecraft:custom_data={\
+		iframe_ui:1b,\
+		button:1b\
+	}\
+]
+
 item replace entity @s hotbar.2 with minecraft:iron_sword[\
 	minecraft:enchantments={\
 		"minecraft:sharpness":255\

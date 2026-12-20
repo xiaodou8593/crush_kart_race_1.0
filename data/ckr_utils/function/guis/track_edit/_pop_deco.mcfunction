@@ -3,4 +3,6 @@
 # 传入玩家为执行者
 # 需要在ckr_utils:guis/deco_edit界面下运行
 
+scoreboard objectives remove ckr_place_torch
+
 function iframe:gui_stack/_pop

@@ -1,0 +1,11 @@
+#ckr_decos:torch/doc.mcfo
+
+# torch临时对象
+_this:{
+	coord:{
+		<x,int,1w>,
+		<y,int,1w>,
+		<z,int,1w>
+	},
+	rotation:<rotation,int,1>
+}

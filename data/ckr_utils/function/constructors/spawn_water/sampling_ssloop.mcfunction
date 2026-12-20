@@ -18,12 +18,12 @@ function math:ellipse/_to_uvec
 scoreboard players operation a int = a_max int
 scoreboard players operation b int = b_max int
 # 计算外层椭圆距离
-execute store result score stemp_max int run compute default float math:ellipse/_calc_dist
+execute store result score stemp_max int run compute default float math:ellipse/_calc_dist_uvec
 
 # 基础偏移
 scoreboard players add stemp_min int 20000
-# 至少留出两格距离给沙滩
-scoreboard players remove stemp_max int 20000
+# 至少留出三格距离给沙滩
+scoreboard players remove stemp_max int 30000
 scoreboard players operation stemp_max int > stemp_min int
 scoreboard players operation stemp_max int -= stemp_min int
 execute store result score stemp_max int run compute default float ckr_utils:constructors/spawn_water/_sampling_scale

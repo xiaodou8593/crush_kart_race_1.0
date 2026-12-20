@@ -14,7 +14,7 @@ data modify storage ckr_decos:io input set from storage ckr_decos:io result
 function ckr_decos:tree_1/_new
 execute as @e[tag=result,limit=1] run function ckr_decos:tree_1/_update_display_as
 
-# 计时器+1
+# 计数器+1
 function iframe:player_space/_get
 execute store result score temp_cnt int run data get storage iframe:io player.deco_cnt
 execute store result score @e[tag=result,limit=1] int store result storage iframe:io player.deco_cnt int 1 run scoreboard players add temp_cnt int 1

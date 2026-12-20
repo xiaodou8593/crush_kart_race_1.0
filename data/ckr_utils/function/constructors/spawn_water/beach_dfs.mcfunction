@@ -1,12 +1,13 @@
 #ckr_utils:constructors/spawn_water/beach_dfs
 # ckr_utils:constructors/spawn_water/beach_dfs_start调用
 
-scoreboard players set res int 0
-execute if block ~ ~ ~ air run scoreboard players set res int 1
-execute if score res int matches 0 run return fail
-
+execute unless loaded ~ ~ ~ run return fail
+execute unless block ~ ~ ~ minecraft:air run return fail
+execute if score sloop int >= stemp_dfs_limit int run return run function ckr_utils:constructors/spawn_water/dfs_pause
+scoreboard players add sloop int 1
 setblock ~ ~-1 ~ minecraft:stone
-setblock ~ ~ ~ minecraft:sand
+execute store success score res int run setblock ~ ~ ~ minecraft:sand
+execute unless score res int matches 1 run return fail
 
 execute positioned ~1 ~ ~ run function ckr_utils:constructors/spawn_water/beach_dfs
 execute positioned ~-1 ~ ~ run function ckr_utils:constructors/spawn_water/beach_dfs
