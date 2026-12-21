@@ -10,3 +10,4 @@ scoreboard players operation fill_layer int = @s fill_layer
 scoreboard players operation dfs_pause int = @s dfs_pause
 data modify storage ckr_utils:io dfs_pause_pos_list set from entity @s data.dfs_pause_pos_list
 data modify storage ckr_utils:io blossom_shore set from entity @s data.blossom_shore
+data modify storage vp_core:io field_center set from entity @s data.field_center

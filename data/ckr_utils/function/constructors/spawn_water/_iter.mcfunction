@@ -3,6 +3,7 @@
 # 输出entity @e[tag=vp_instance]
 
 data modify storage vp_core:io temp_state set from storage vp_core:io constructor_state
+execute if data storage vp_core:io {temp_state:"shifting"} run function ckr_utils:constructors/spawn_water/shifting
 execute if data storage vp_core:io {temp_state:"sampling"} run function ckr_utils:constructors/spawn_water/sampling
 execute if data storage vp_core:io {temp_state:"polyline"} run function ckr_utils:constructors/spawn_water/polyline
 execute if data storage vp_core:io {temp_state:"center_rec_stone"} run function ckr_utils:constructors/spawn_water/center_rec_stone

@@ -23,6 +23,7 @@ execute if score temp_cnt int matches 1.. run return fail
 # 构造器时序
 execute as @e[tag=vp_constructor,tag=chunk_loader] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=area_clear] run return run tag @s add running
+execute as @e[tag=vp_constructor,tag=spawn_water] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=spawn_decos] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=spawn_planes] run return run tag @s add running
 execute as @e[tag=vp_constructor,tag=spawn_slopes] run return run tag @s add running

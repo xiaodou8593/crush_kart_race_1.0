@@ -9,5 +9,6 @@ _this:{
 	fill_layer:<fill_layer,int>,
 	dfs_pause:<dfs_pause,int>,
 	dfs_pause_pos_list:[storage ckr_utils:io dfs_pause_pos_list,ListVoid],
-	blossom_shore:[storage ckr_utils:io blossom_shore,ListVoid]
+	blossom_shore:[storage ckr_utils:io blossom_shore,ListVoid],
+	field_center:[storage vp_core:io field_center,ListDouble,3]
 }

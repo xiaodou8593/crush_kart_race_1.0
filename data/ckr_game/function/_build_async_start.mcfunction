@@ -3,7 +3,7 @@
 
 # 设置游戏时间
 gamerule advance_time false
-time set 22255
+function vp_core:utils/_set_gametime with storage ckr_game:io list_tracks[0]
 
 # vp_joiner观看游戏实例构造过程（如果区块过多，性能压力较大，该片段可删除！）
 gamemode spectator @a[tag=vp_joiner]
@@ -129,6 +129,13 @@ function ckr_utils:constructors/spawn_decos/_new
 execute unless data storage ckr_utils:io input.list_decos[0] run kill @e[tag=result,limit=1]
 tag @e[tag=result,limit=1] add speed_2x
 tag @e[tag=result,limit=1] add speed_4x
+
+# 生成spawn_water构造器
+data modify storage ckr_utils:io input set from storage ckr_utils:class spawn_water_plate
+data modify storage ckr_utils:io input.water_area_plate set from storage ckr_game:io list_tracks[0].water_area_plate
+data modify storage ckr_utils:io input.field_center set from storage vp_core:io field_center
+function ckr_utils:constructors/spawn_water/_new
+execute unless data storage ckr_game:io list_tracks[0].water_area_plate run kill @e[tag=result,limit=1]
 
 # 转动赛道列表
 function ckr_game:_next_track

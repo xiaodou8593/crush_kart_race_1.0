@@ -10,3 +10,4 @@ execute store result score fill_layer int run data get storage ckr_utils:io inpu
 execute store result score dfs_pause int run data get storage ckr_utils:io input.dfs_pause
 data modify storage ckr_utils:io dfs_pause_pos_list set from storage ckr_utils:io input.dfs_pause_pos_list
 data modify storage ckr_utils:io blossom_shore set from storage ckr_utils:io input.blossom_shore
+data modify storage vp_core:io field_center set from storage ckr_utils:io input.field_center
