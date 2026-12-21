@@ -10,9 +10,9 @@ data modify storage ckr_utils:io list_uuids set value []
 execute store result score vehicles_cnt int run data get storage ckr_utils:io list_uuids
 scoreboard players set d int 3
 scoreboard players set l int 3
-execute positioned -56.0 -34 185 rotated 0.0 0.0 as @e[tag=math_marker,limit=1] run function ckr_utils:constructors/spawn_vehicles/_anchor_to
+execute positioned 70.0 -36.0 145.0 rotated 90.0 0.0 as @e[tag=math_marker,limit=1] run function ckr_utils:constructors/spawn_vehicles/_anchor_to
 function ckr_utils:constructors/spawn_vehicles/_model
-#tellraw @a ["result: ", {"nbt":"result","storage":"ckr_utils:io"}]
+tellraw @a ["result: ", {"nbt":"result","storage":"ckr_utils:io"}]
 data modify storage ckr_utils:io input set from storage ckr_utils:io result
 execute positioned 0.0 0.0 0.0 run function ckr_utils:constructors/spawn_vehicles/_new
 tag @e[tag=result,limit=1] add test

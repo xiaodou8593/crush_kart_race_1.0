@@ -18,6 +18,7 @@ scoreboard players operation y int = vec_y int
 scoreboard players operation z int = vec_z int
 scoreboard players set d int 12000
 scoreboard players set l int 20000
+scoreboard players operation d int >< l int
 #data modify storage math:io render_command set from storage math:class particle_commands.red_dust
 scoreboard players set r int 255
 scoreboard players set g int 0

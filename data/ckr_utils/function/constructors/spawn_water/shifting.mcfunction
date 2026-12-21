@@ -11,4 +11,4 @@ data modify storage ckr_utils:io input set from storage ckr_utils:io water_area_
 function ckr_utils:water_area/_proj
 function ckr_utils:water_area/_shift_vec
 function ckr_utils:water_area/_model
-data modify storage ckr_utils:io water_area_plate set from storage ckr_utils:io input
+data modify storage ckr_utils:io water_area_plate set from storage ckr_utils:io result
