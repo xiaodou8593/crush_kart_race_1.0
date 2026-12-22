@@ -5,7 +5,7 @@ scoreboard players set res int 0
 execute if block ~ ~ ~ minecraft:cherry_leaves run scoreboard players set res int 1
 execute if block ~ ~1 ~ minecraft:cherry_leaves run scoreboard players set res int 1
 execute if block ~ ~2 ~ minecraft:cherry_leaves run scoreboard players set res int 1
-execute if score res int matches 0 run return run tag @s remove ckr_utils_custom_area_info
+execute if score res int matches 0 run return run execute on vehicle on vehicle run tag @s remove ckr_utils_custom_area_info
 
 function vp_core:player_space/_get
 execute store result score temp_hp int run data get storage vp_core:io result.vehicle_hp

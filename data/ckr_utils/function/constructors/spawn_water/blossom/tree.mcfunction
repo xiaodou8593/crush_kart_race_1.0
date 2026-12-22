@@ -13,7 +13,7 @@ execute if data storage vp_core:io {control_state:"waiting"} run return fail
 # 生成自定义事件区域
 function ckr_utils:water_area/_push
 tp @s ~ ~1 ~
-data modify storage math:io xyz set from entity @s
+data modify storage math:io xyz set from entity @s Pos
 execute store result score x int run data get storage math:io xyz[0] 10000
 execute store result score y int run data get storage math:io xyz[1] 10000
 execute store result score z int run data get storage math:io xyz[2] 10000
