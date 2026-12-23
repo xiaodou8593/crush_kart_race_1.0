@@ -18,3 +18,4 @@ execute as 0-0-0-0-1 on origin on passengers on passengers run function ckr_play
 execute at @s anchored eyes positioned ^ ^-0.5 ^ run playsound minecraft:block.netherrack.step player @a ~ ~ ~ 1 0.5
 
 kill @s
+execute on passengers if entity @s[tag=ckr_creeper_explosion] run kill @s

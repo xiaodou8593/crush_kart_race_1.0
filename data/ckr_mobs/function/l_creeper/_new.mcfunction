@@ -5,6 +5,6 @@
 # 输出 @e[tag=result,limit=1]
 
 tag @e[tag=result] remove result
-summon creeper ~ ~ ~ {Tags:["ckr_mobs_l_creeper", "result"],ExplosionRadius:5,Fuse:8,powered:1b}
+summon creeper ~ ~ ~ {Tags:["ckr_mobs_l_creeper", "result"],ExplosionRadius:1,Fuse:12,powered:1b,Passengers:[{id:"minecraft:marker",Tags:["ckr_creeper_explosion"],CustomName:"ckr_creeper_explosion"}]}
 execute as @e[tag=result,limit=1] run function ckr_mobs:l_creeper/set
 execute as @e[tag=result,limit=1] run function ckr_mobs:l_creeper/set_operation

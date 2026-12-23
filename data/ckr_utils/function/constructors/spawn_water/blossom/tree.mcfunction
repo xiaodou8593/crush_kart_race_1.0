@@ -17,9 +17,9 @@ data modify storage math:io xyz set from entity @s Pos
 execute store result score x int run data get storage math:io xyz[0] 10000
 execute store result score y int run data get storage math:io xyz[1] 10000
 execute store result score z int run data get storage math:io xyz[2] 10000
-scoreboard players set d int 30000
+scoreboard players set d int 50000
 scoreboard players set h int 90000
-scoreboard players set l int 30000
+scoreboard players set l int 50000
 function ckr_utils:custom_area/_calc_chunk_range
 data modify storage ckr_utils:io run_func set value "ckr_vehicles:_cherry_health"
 function ckr_utils:custom_area/_model

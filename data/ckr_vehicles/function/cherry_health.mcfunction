@@ -14,3 +14,7 @@ scoreboard players add temp_hp int 10
 execute store result storage vp_core:io result.vehicle_hp int 1 run scoreboard players operation temp_hp int < temp_mhp int
 function vp_core:player_space/_store
 tag @s add ckr_ui_update
+
+playsound minecraft:block.beacon.power_select player @a ~ ~ ~ 1.0 2.0
+execute anchored eyes run particle minecraft:cherry_leaves ^ ^ ^ 0.5 0.5 0.5 0.1 18 force @a[distance=..32]
+title @s actionbar {"text":"樱花修复了载具10点生命值","color":"light_purple"}

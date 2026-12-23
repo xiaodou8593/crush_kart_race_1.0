@@ -24,7 +24,7 @@ data modify storage ckr_game:io list_tracks[-1].strip_plates set value [{chunk_r
 data modify storage ckr_game:io list_tracks[-1].spawn_vehicles_plate set value {vehicles_cnt: 0, xyzw: [0.0d, 0.0d, 0.0d, 1.0d], start_xyzw: [-2.0E-4d, -0.7169d, -2.0E-4d, 0.6971d], orth_xyzw: [0.7169d, -2.0E-4d, 0.6971d, 2.0E-4d], vp_progress: 0, center: [7.5d, 7.0d, 33.5d], range: [3.0d, 3.0d], ivec: [1.0d, 0.0d, 0.0d], quat_phi: 0, jvec: [0.0d, 1.0d, 0.0d], kvec: [0.0d, 0.0d, 1.0d], list_uuids: [], list_vehicle_modules:[]}
 data modify storage ckr_game:io list_tracks[-1].plane_y set value -50.0d
 data modify storage ckr_game:io list_tracks[-1].laps_total set value 5
-data modify storage ckr_game:io list_tracks[-1].max_time set value 120000
+data modify storage ckr_game:io list_tracks[-1].max_time set value 12000
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_plates set value []
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_plates append from storage ckr_mobs:class generic_plates[]
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_max set value 20
@@ -37,18 +37,20 @@ data modify storage ckr_game:io list_tracks[-1].strip_plates set value [{chunk_r
 data modify storage ckr_game:io list_tracks[-1].spawn_vehicles_plate set value {vehicles_cnt: 0, xyzw: [0.0d, -0.7072d, 0.0d, 0.7071000000000001d], start_xyzw: [0.0d, 0.0d, 0.0d, 1.0d], center: [133.5d, 5.0d, -7.0d], range: [3.0d, 3.0d], orth_xyzw: [0.0d, 0.0d, 1.0d, 0.0d], vp_progress: 0, list_vehicle_modules: [], ivec: [0.0d, 0.0d, 0.9999d], quat_phi: 0, jvec: [0.0d, 0.9999d, 0.0d], kvec: [-1.0d, 0.0d, 0.0d], list_uuids: []}
 data modify storage ckr_game:io list_tracks[-1].plane_y set value -50.0d
 data modify storage ckr_game:io list_tracks[-1].laps_total set value 5
-data modify storage ckr_game:io list_tracks[-1].max_time set value 120000
+data modify storage ckr_game:io list_tracks[-1].max_time set value 18000
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_plates set value []
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_plates append from storage ckr_mobs:class generic_plates[]
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_plates append from storage ckr_mobs:class generic_plates[]
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_plates append from storage ckr_mobs:class generic_plates[]
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_plates append from storage ckr_mobs:class l_creeper_plate
 data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_max set value 20
-data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_interval set value 2
+data modify storage ckr_game:io list_tracks[-1].pool_plates[].spawn_interval set value 4
 data modify storage ckr_game:io list_tracks[-1].pool_plates[4].spawn_plates set value []
 data modify storage ckr_game:io list_tracks[-1].pool_plates[5].spawn_plates set value []
 data modify storage ckr_game:io list_tracks[-1].pool_plates[4].spawn_plates append from storage ckr_mobs:class generic_plates[{entity_type:"minecraft:skeleton"}]
 data modify storage ckr_game:io list_tracks[-1].pool_plates[5].spawn_plates append from storage ckr_mobs:class generic_plates[{entity_type:"minecraft:skeleton"}]
+data modify storage ckr_game:io list_tracks[-1].pool_plates[4].spawn_plates append from storage ckr_mobs:class generic_drowned_plate
+data modify storage ckr_game:io list_tracks[-1].pool_plates[5].spawn_plates append from storage ckr_mobs:class generic_drowned_plate
 data modify storage ckr_game:io list_tracks[-1].gametime set value 18500
 data modify storage ckr_game:io list_tracks[-1].water_area_plate set value {inner_bound: [100.0d, 65.0d], outer_bound: [165.0d, 125.0d], center: [0.0d, 0.0d, 0.5d], h: 50.0d}
 

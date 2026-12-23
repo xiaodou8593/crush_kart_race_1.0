@@ -5,4 +5,5 @@
 
 function ckr_player:race_result_list/_model
 function ckr_player:race_result_table/store_list with storage ckr_player:io {}
+data modify storage ckr_player:io last_track_id set from storage ckr_player:io input
 function ckr_player:race_result_table/get_list with storage ckr_player:io {}
