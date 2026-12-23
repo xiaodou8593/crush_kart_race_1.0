@@ -5,9 +5,14 @@
 gamerule advance_time false
 function vp_core:utils/_set_gametime with storage ckr_game:io list_tracks[0]
 
+# 投射游戏排行榜
+data modify storage ckr_player:io input set from storage ckr_game:io list_tracks[0].id
+function ckr_player:race_result_table/_switch_active_id
+
 # vp_joiner观看游戏实例构造过程（如果区块过多，性能压力较大，该片段可删除！）
-gamemode spectator @a[tag=vp_joiner]
-execute as @e[tag=math_marker,limit=1] run function ckr_game:watch_build
+execute store result score temp_cnt int if entity @a[tag=vp_joiner]
+execute if score temp_cnt int matches 1 run gamemode spectator @a[tag=vp_joiner]
+execute if score temp_cnt int matches 1 as @e[tag=math_marker,limit=1] run function ckr_game:watch_build
 
 # 确保模拟器处于停止运行状态
 function vve_tutor:simulator/_stop

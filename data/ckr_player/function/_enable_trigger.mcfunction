@@ -4,3 +4,5 @@
 
 scoreboard players enable @s ckr_stats
 scoreboard players enable @s ckr_stats_self
+scoreboard players enable @s ckr_stats_next
+scoreboard players enable @s ckr_stats_last

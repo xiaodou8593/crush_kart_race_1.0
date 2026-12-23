@@ -4,3 +4,5 @@
 
 scoreboard players reset @s ckr_stats
 scoreboard players reset @s ckr_stats_self
+scoreboard players reset @s ckr_stats_next
+scoreboard players reset @s ckr_stats_last
