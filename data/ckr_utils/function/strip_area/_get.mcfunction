@@ -17,3 +17,4 @@ scoreboard players operation index int = @s index
 scoreboard players operation respawn_x int = @s respawn_x
 scoreboard players operation respawn_y int = @s respawn_y
 scoreboard players operation respawn_z int = @s respawn_z
+scoreboard players operation respawn_theta int = @s respawn_theta

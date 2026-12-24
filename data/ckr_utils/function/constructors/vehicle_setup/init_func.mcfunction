@@ -13,6 +13,7 @@ execute as @e[tag=ckr_utils_strip_area] if score @s index = tempid int run tag @
 execute as @e[tag=tmp,limit=1] store result storage marker_control:io result.respawn_pos[0] double 0.0001 run scoreboard players get @s respawn_x
 execute as @e[tag=tmp,limit=1] store result storage marker_control:io result.respawn_pos[1] double 0.0001 run scoreboard players get @s respawn_y
 execute as @e[tag=tmp,limit=1] store result storage marker_control:io result.respawn_pos[2] double 0.0001 run scoreboard players get @s respawn_z
+execute as @e[tag=tmp,limit=1] store result storage marker_control:io result.respawn_theta double 0.0001 run scoreboard players get @s respawn_theta
 tag @e[tag=tmp] remove tmp
 # 已过检查点数据
 execute store result storage marker_control:io result.last_index int 1 run scoreboard players get tempid int

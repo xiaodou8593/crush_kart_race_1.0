@@ -16,3 +16,4 @@ execute store result score @s index run data get storage ckr_utils:io input.inde
 execute store result score @s respawn_x run data get storage ckr_utils:io input.respawn_pos[0] 10000
 execute store result score @s respawn_y run data get storage ckr_utils:io input.respawn_pos[1] 10000
 execute store result score @s respawn_z run data get storage ckr_utils:io input.respawn_pos[2] 10000
+execute store result score @s respawn_theta run data get storage ckr_utils:io input.respawn_theta 10000

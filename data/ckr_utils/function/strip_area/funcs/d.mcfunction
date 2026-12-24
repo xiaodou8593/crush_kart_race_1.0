@@ -16,6 +16,7 @@ execute if score temp_mod int matches 1.. run return fail
 execute store result storage marker_control:io result.respawn_pos[0] double 0.0001 run scoreboard players get respawn_x int
 execute store result storage marker_control:io result.respawn_pos[1] double 0.0001 run scoreboard players get respawn_y int
 execute store result storage marker_control:io result.respawn_pos[2] double 0.0001 run scoreboard players get respawn_z int
+execute store result storage marker_control:io result.respawn_theta double 0.0001 run scoreboard players get respawn_theta int
 # 经过当前检查点
 execute store result storage marker_control:io result.last_index int 1 run scoreboard players get index int
 # 增加圈数

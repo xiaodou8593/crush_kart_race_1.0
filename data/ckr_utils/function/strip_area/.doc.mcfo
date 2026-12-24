@@ -24,5 +24,6 @@ _this:{
 		<respawn_x,int,1w>,
 		<respawn_y,int,1w>,
 		<respawn_z,int,1w>
-	}
+	},
+	respawn_theta:<respawn_theta,int,1w>
 }

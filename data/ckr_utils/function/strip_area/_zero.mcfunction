@@ -16,3 +16,4 @@ scoreboard players set index int 0
 scoreboard players set respawn_x int 0
 scoreboard players set respawn_y int 0
 scoreboard players set respawn_z int 0
+scoreboard players set respawn_theta int 0
