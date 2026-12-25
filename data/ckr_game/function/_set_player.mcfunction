@@ -17,6 +17,7 @@ data modify storage vp_core:io result.vehicle_mhp set value 120
 function ckr_game:set_vehicle_mhp with storage module_control:io result
 data modify storage vp_core:io result.vehicle_hp set from storage vp_core:io result.vehicle_mhp
 data modify storage vp_core:io result.ckr_coins set value 0
+execute store result storage vp_core:io result.ckr_life_cnt int 1 run scoreboard players get ckr_life_cnt int
 function vp_core:player_space/_store
 
 # 骑乘自己的载具

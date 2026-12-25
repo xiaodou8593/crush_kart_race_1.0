@@ -13,6 +13,10 @@ function ckr_decos:_init
 function ckr_vehicles:_init
 function vve_tutor:_init
 
+# 游戏随机序列
+random reset ckr_game:global_rand 0 false true
+# 获取随机数: random value 0..2147483646 ckr_game:global_rand
+
 data modify storage ckr_game:io rec set value []
 
 scoreboard players set 20 int 20

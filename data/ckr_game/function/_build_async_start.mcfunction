@@ -17,6 +17,8 @@ execute if score temp_cnt int matches 1 as @e[tag=math_marker,limit=1] run funct
 # 确保模拟器处于停止运行状态
 function vve_tutor:simulator/_stop
 
+# 设置生命次数
+scoreboard players set ckr_life_cnt int 2147483647
 # 设置虚空线
 #scoreboard players set plane_y int -500000
 execute store result score plane_y int run data get storage ckr_game:io list_tracks[0].plane_y 10000
@@ -26,6 +28,12 @@ execute store result score ckr_laps_total int run data get storage ckr_game:io l
 scoreboard players set ckr_no_limit int 0
 # 设置超时限制
 execute store result score ckr_max_time int run data get storage ckr_game:io list_tracks[0].max_time
+
+execute store result score res int run random value 0..2147483646 ckr_game:global_rand
+scoreboard players operation res int /= 10000 int
+scoreboard players operation res int %= 2 int
+execute if score res int matches 0 run function ckr_game:modes/timed/_enter
+execute if score res int matches 1 run function ckr_game:modes/survival/_enter
 
 # 生成chunk_loader构造器
 data modify storage vp_core:io input set from storage vp_core:class chunk_loader_plate

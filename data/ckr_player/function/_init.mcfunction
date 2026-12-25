@@ -10,9 +10,10 @@ scoreboard objectives add ckr_stats_index dummy
 
 # 胜利计时
 scoreboard objectives add ckr_player_winning dummy
-
 # 超时计时
 scoreboard objectives add ckr_player_tle dummy
+# 被淘汰计时
+scoreboard objectives add ckr_player_game_out dummy
 
 # 无敌计时
 scoreboard objectives add ckr_invulnerable dummy
