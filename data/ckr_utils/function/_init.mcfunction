@@ -31,3 +31,19 @@ function ckr_utils:water_area/init
 function ckr_utils:wall_area/init
 function ckr_utils:pool_area/init
 function ckr_utils:total_time/init
+
+execute if data storage ckr_utils:io air_init.done run return fail
+# 空气区域
+scoreboard players set x int -300000
+scoreboard players set y int -64
+scoreboard players set z int 0
+scoreboard players set d int 1
+scoreboard players set h int 300
+scoreboard players set l int 1
+function math:block_space/_model
+data modify storage ckr_utils:io air_init set from storage math:io result
+data modify storage math:io render_command set value "fill ~ ~ ~ ~31 ~ ~31 minecraft:air"
+function math:block_space/_render_async_start
+data modify storage ckr_utils:io air_init.render_progress set from storage math:io render_progress
+# 强加载区块
+execute as @e[tag=math_marker,limit=1] run function ckr_utils:air_init

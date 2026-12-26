@@ -3,7 +3,7 @@
 # 输出<ckr_life_cnt,int>
 # 输出<ckr_max_time,int>
 
-scoreboard players set ckr_life_cnt int 3
+scoreboard players set ckr_life_cnt int 1
 scoreboard players set ckr_max_time int 2147483647
 
 # 赛前简报：此时参赛玩家仍为 vp_joiner

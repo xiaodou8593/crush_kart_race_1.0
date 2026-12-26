@@ -22,9 +22,9 @@ data modify storage ckr_vehicles:io vehicle_name_table."ckr_vehicles:heavy_car/"
 # 载具血量映射表
 data modify storage ckr_vehicles:io vehicle_mhp_table set value {}
 data modify storage ckr_vehicles:io vehicle_mhp_table."vve_tutor:blue_car/" set value 50
-data modify storage ckr_vehicles:io vehicle_mhp_table."ckr_vehicles:green_car/" set value 65
+data modify storage ckr_vehicles:io vehicle_mhp_table."ckr_vehicles:green_car/" set value 90
 data modify storage ckr_vehicles:io vehicle_mhp_table."ckr_vehicles:test_car/" set value 60
-data modify storage ckr_vehicles:io vehicle_mhp_table."ckr_vehicles:heavy_car/" set value 55
+data modify storage ckr_vehicles:io vehicle_mhp_table."ckr_vehicles:heavy_car/" set value 75
 
 # 载具模块列表
 data modify storage ckr_vehicles:class list_vehicle_modules set value []

@@ -1,7 +1,6 @@
 #ckr_vehicles:exploding/set_player
 # ckr_vehicles:exploding/main调用
 
-tellraw @a [{"selector":"@s"},{"text":"的载具爆炸了"}]
 effect clear @s minecraft:regeneration
 
 function vp_core:player_space/_get

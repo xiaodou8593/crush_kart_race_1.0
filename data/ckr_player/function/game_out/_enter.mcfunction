@@ -2,7 +2,7 @@
 # 玩家进入被淘汰状态
 # 传入玩家为执行者
 
-scoreboard players set @s ckr_player_game_out 20
+scoreboard players set @s ckr_player_game_out 1
 tag @s add ckr_player_game_out
 
 # 播放title

@@ -31,9 +31,9 @@ execute store result score ckr_max_time int run data get storage ckr_game:io lis
 
 execute store result score res int run random value 0..2147483646 ckr_game:global_rand
 scoreboard players operation res int /= 10000 int
-scoreboard players operation res int %= 2 int
-execute if score res int matches 0 run function ckr_game:modes/timed/_enter
-execute if score res int matches 1 run function ckr_game:modes/survival/_enter
+scoreboard players operation res int %= 10 int
+execute if score res int matches 0..4 run function ckr_game:modes/timed/_enter
+execute if score res int matches 5..9 run function ckr_game:modes/survival/_enter
 
 # 生成chunk_loader构造器
 data modify storage vp_core:io input set from storage vp_core:class chunk_loader_plate

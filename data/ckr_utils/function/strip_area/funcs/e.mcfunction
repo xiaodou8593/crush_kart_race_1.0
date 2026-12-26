@@ -3,14 +3,11 @@
 
 function marker_control:data/_get
 execute store result score temp_index int run data get storage marker_control:io result.last_index
-scoreboard players operation temp_mod int = index int
-scoreboard players operation temp_mod int -= temp_index int
-execute store result score temp_d int run scoreboard players operation temp_mod int %= strips_cnt int
-execute if score temp_mod int matches 0 run scoreboard players operation temp_mod int = strips_cnt int
-scoreboard players operation temp_mod int *= 2 int
-scoreboard players operation temp_mod int -= strips_cnt int
-# 过滤倒圈情况
-execute if score temp_mod int matches 1.. run return fail
+scoreboard players operation temp_mod int = temp_index int
+scoreboard players add temp_mod int 1
+scoreboard players operation temp_mod int %= strips_cnt int
+# 严格要求顺序
+execute unless score temp_mod int = index int run return fail
 
 # 到标号n-1检查点的距离
 scoreboard players operation temp_e int = strips_cnt int

@@ -26,5 +26,6 @@ function vve:vehicle/_store
 function ckr_vehicles:_sync_motion
 
 # 玩家朝向
+scoreboard players set phi int 300000
 execute as 0-0-0-0-0 run function math:rot/_to_rotation
 execute on passengers on passengers rotated as 0-0-0-0-0 run rotate @s ~ ~
