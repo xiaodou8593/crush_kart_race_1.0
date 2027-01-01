@@ -2,7 +2,7 @@
 # 使用临时对象构建数据模板
 # 输出数据模板storage ckr_utils:io result
 
-data modify storage ckr_utils:io result set value {vp_progress:0, list_decos:0b, decos_cnt:0, field_center:[0.0d, 0.0d, 0.0d]}
+data modify storage ckr_utils:io result set value {vp_progress:0, list_decos:[], decos_cnt:0, field_center:[0.0d, 0.0d, 0.0d]}
 
 execute store result storage ckr_utils:io result.vp_progress int 1 run scoreboard players get vp_progress int
 data modify storage ckr_utils:io result.list_decos set from storage ckr_utils:io list_decos

@@ -1,0 +1,11 @@
+#ckr_decos:glow_tree/doc.mcfo
+# coord 是树根所在方块的坐标
+# shape 从 0 到 3 分别是细高树、高树、阔冠树和巨树
+# 4 和 5 的长枝沿局部 X 正方向伸展，6 和 7 是林下小树
+# 8 到 15 分别对应 0 到 7 的加长版本，树干下部多出 22 格
+# rotation 每加 1 顺时针转 90 度，范围 0 到 3
+_this:{
+	coord:{<x,int,1w>,<y,int,1w>,<z,int,1w>},
+	shape:<tree_shape,int>,
+	rotation:<rotation,int>
+}

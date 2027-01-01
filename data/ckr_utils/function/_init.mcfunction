@@ -23,6 +23,7 @@ function ckr_utils:constructors/spawn_vehicles/init
 function ckr_utils:constructors/vehicle_setup/init
 function ckr_utils:constructors/spawn_pools/init
 function ckr_utils:constructors/spawn_walls/init
+function ckr_utils:constructors/fillbiome/init
 function ckr_utils:constructors/spawn_water/init
 function ckr_utils:constructors/spawn_decos/init
 function ckr_utils:custom_area/init

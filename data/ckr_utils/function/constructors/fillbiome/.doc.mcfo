@@ -1,0 +1,12 @@
+#ckr_utils:constructors/fillbiome/.doc.mcfo
+
+# field_size和field_height以48格为单位，field_center为底面中心
+_this:{
+    progress:<vp_progress,int>,
+    field_size:[storage ckr_utils:io fillbiome.field_size,Int],
+    field_height:[storage ckr_utils:io fillbiome.field_height,Int],
+    field_center:[storage ckr_utils:io fillbiome.field_center,ListDouble,3],
+    field_index:[storage ckr_utils:io fillbiome.field_index,Int],
+    biome:[storage ckr_utils:io fillbiome.biome,String],
+    replace:[storage ckr_utils:io fillbiome.replace,String]
+}

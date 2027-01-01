@@ -1,5 +1,5 @@
 #ckr_utils:constructors/spawn_decos/init
-# 初始化spawn_decos模块
+# ckr_utils:_init调用
 
 # 初始化模块控制
 scoreboard objectives add int dummy
@@ -10,7 +10,7 @@ data modify storage module_control:io input set value {prefix:"ckr_utils:constru
 function module_control:data/_reg
 scoreboard players operation #ckr_utils:constructors/spawn_decos/ module_id = res int
 
-data modify storage ckr_utils:io list_decos set value 0b
+data modify storage ckr_utils:io list_decos set value []
 data modify storage vp_core:io field_center set value [0.0d, 0.0d, 0.0d]
 
 scoreboard objectives add vp_progress dummy

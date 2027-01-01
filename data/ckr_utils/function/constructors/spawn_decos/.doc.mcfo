@@ -1,5 +1,6 @@
 #ckr_utils:constructors/spawn_decos/doc.mcfo
 
+# 荧光森林比赛使用 storage ckr_utils:io forest_decos，编辑器使用临时对象的 list_decos
 # spawn_decos临时对象
 _this:{
 	progress:<vp_progress,int>,
