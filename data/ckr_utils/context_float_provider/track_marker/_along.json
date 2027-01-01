@@ -1,0 +1,158 @@
+{
+	"type": "min",
+	"inputs": [
+		{
+			"type": "from_int",
+			"input": {
+				"type": "score",
+				"target": {
+					"type": "context",
+					"target": "this"
+				},
+				"score": "seg_len"
+			}
+		},
+		{
+			"type": "max",
+			"inputs": [
+				0,
+				{
+					"type": "round",
+					"input": {
+						"type": "div",
+						"left": {
+							"type": "add",
+							"inputs": [
+								{
+									"type": "mul",
+									"inputs": [
+										{
+											"type": "from_int",
+											"input": {
+												"type": "sub",
+												"left": {
+													"type": "score",
+													"target": {
+														"type": "fixed",
+														"name": "x"
+													},
+													"score": "int"
+												},
+												"right": {
+													"type": "score",
+													"target": {
+														"type": "context",
+														"target": "this"
+													},
+													"score": "start_x"
+												}
+											}
+										},
+										{
+											"type": "from_int",
+											"input": {
+												"type": "score",
+												"target": {
+													"type": "context",
+													"target": "this"
+												},
+												"score": "delta_x"
+											}
+										}
+									]
+								},
+								{
+									"type": "mul",
+									"inputs": [
+										{
+											"type": "from_int",
+											"input": {
+												"type": "sub",
+												"left": {
+													"type": "score",
+													"target": {
+														"type": "fixed",
+														"name": "y"
+													},
+													"score": "int"
+												},
+												"right": {
+													"type": "score",
+													"target": {
+														"type": "context",
+														"target": "this"
+													},
+													"score": "start_y"
+												}
+											}
+										},
+										{
+											"type": "from_int",
+											"input": {
+												"type": "score",
+												"target": {
+													"type": "context",
+													"target": "this"
+												},
+												"score": "delta_y"
+											}
+										}
+									]
+								},
+								{
+									"type": "mul",
+									"inputs": [
+										{
+											"type": "from_int",
+											"input": {
+												"type": "sub",
+												"left": {
+													"type": "score",
+													"target": {
+														"type": "fixed",
+														"name": "z"
+													},
+													"score": "int"
+												},
+												"right": {
+													"type": "score",
+													"target": {
+														"type": "context",
+														"target": "this"
+													},
+													"score": "start_z"
+												}
+											}
+										},
+										{
+											"type": "from_int",
+											"input": {
+												"type": "score",
+												"target": {
+													"type": "context",
+													"target": "this"
+												},
+												"score": "delta_z"
+											}
+										}
+									]
+								}
+							]
+						},
+						"right": {
+							"type": "from_int",
+							"input": {
+								"type": "score",
+								"target": {
+									"type": "context",
+									"target": "this"
+								},
+								"score": "seg_len"
+							}
+						}
+					}
+				}
+			]
+		}
+	]
+}

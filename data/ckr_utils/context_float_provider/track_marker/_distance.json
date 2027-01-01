@@ -1,0 +1,71 @@
+{
+	"type": "length",
+	"inputs": [
+		{
+			"type": "from_int",
+			"input": {
+				"type": "sub",
+				"left": {
+					"type": "score",
+					"target": {
+						"type": "fixed",
+						"name": "x"
+					},
+					"score": "int"
+				},
+				"right": {
+					"type": "score",
+					"target": {
+						"type": "fixed",
+						"name": "vec_x"
+					},
+					"score": "int"
+				}
+			}
+		},
+		{
+			"type": "from_int",
+			"input": {
+				"type": "sub",
+				"left": {
+					"type": "score",
+					"target": {
+						"type": "fixed",
+						"name": "y"
+					},
+					"score": "int"
+				},
+				"right": {
+					"type": "score",
+					"target": {
+						"type": "fixed",
+						"name": "vec_y"
+					},
+					"score": "int"
+				}
+			}
+		},
+		{
+			"type": "from_int",
+			"input": {
+				"type": "sub",
+				"left": {
+					"type": "score",
+					"target": {
+						"type": "fixed",
+						"name": "z"
+					},
+					"score": "int"
+				},
+				"right": {
+					"type": "score",
+					"target": {
+						"type": "fixed",
+						"name": "vec_z"
+					},
+					"score": "int"
+				}
+			}
+		}
+	]
+}

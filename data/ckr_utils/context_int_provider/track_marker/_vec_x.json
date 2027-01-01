@@ -1,0 +1,60 @@
+{
+	"type": "add",
+	"inputs": [
+		{
+			"type": "score",
+			"target": {
+				"type": "context",
+				"target": "this"
+			},
+			"score": "start_x"
+		},
+		{
+			"type": "from_float",
+			"input": {
+				"type": "round",
+				"input": {
+					"type": "div",
+					"left": {
+						"type": "mul",
+						"inputs": [
+							{
+								"type": "from_int",
+								"input": {
+									"type": "score",
+									"target": {
+										"type": "context",
+										"target": "this"
+									},
+									"score": "delta_x"
+								}
+							},
+							{
+								"type": "from_int",
+								"input": {
+									"type": "score",
+									"target": {
+										"type": "fixed",
+										"name": "cur_dist"
+									},
+									"score": "int"
+								}
+							}
+						]
+					},
+					"right": {
+						"type": "from_int",
+						"input": {
+							"type": "score",
+							"target": {
+								"type": "context",
+								"target": "this"
+							},
+							"score": "seg_len"
+						}
+					}
+				}
+			}
+		}
+	]
+}

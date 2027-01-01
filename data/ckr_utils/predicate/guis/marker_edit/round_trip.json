@@ -1,0 +1,8 @@
+{
+	"type":"entity_scores",
+	"entity":"this",
+	"scores":{
+		"prefix_dist":{"min":0},
+		"suffix_dist":{"min":0}
+	}
+}

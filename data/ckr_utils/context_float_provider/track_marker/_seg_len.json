@@ -1,0 +1,74 @@
+{
+	"type": "round",
+	"input": {
+		"type": "length",
+		"inputs": [
+			{
+				"type": "from_int",
+				"input": {
+					"type": "sub",
+					"left": {
+						"type": "score",
+						"target": {
+							"type": "fixed",
+							"name": "end_x"
+						},
+						"score": "int"
+					},
+					"right": {
+						"type": "score",
+						"target": {
+							"type": "fixed",
+							"name": "start_x"
+						},
+						"score": "int"
+					}
+				}
+			},
+			{
+				"type": "from_int",
+				"input": {
+					"type": "sub",
+					"left": {
+						"type": "score",
+						"target": {
+							"type": "fixed",
+							"name": "end_y"
+						},
+						"score": "int"
+					},
+					"right": {
+						"type": "score",
+						"target": {
+							"type": "fixed",
+							"name": "start_y"
+						},
+						"score": "int"
+					}
+				}
+			},
+			{
+				"type": "from_int",
+				"input": {
+					"type": "sub",
+					"left": {
+						"type": "score",
+						"target": {
+							"type": "fixed",
+							"name": "end_z"
+						},
+						"score": "int"
+					},
+					"right": {
+						"type": "score",
+						"target": {
+							"type": "fixed",
+							"name": "start_z"
+						},
+						"score": "int"
+					}
+				}
+			}
+		]
+	}
+}

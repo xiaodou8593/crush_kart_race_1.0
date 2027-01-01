@@ -1,5 +1,6 @@
 #ckr_utils:guis/track_edit/save_button
-# ckr_utils:guis/track_edit/main调用
+# ckr_utils:_save_track调用
+# 保存的坐标以场地中心为原点。没有路线的赛道也能保存
 
 function iframe:player_space/_get
 data modify storage ckr_utils:io temp set value {slope_plates:[],plane_plates:[],strip_plates:[],wall_plates:[],pool_plates:[],deco_plates:[]}
@@ -16,6 +17,10 @@ execute if entity @e[tag=ckr_utils_strip_area,tag=!tmp,limit=1] run function ckr
 execute if entity @e[tag=ckr_utils_wall_area,tag=!tmp,limit=1] run function ckr_utils:guis/track_edit/append_wall
 execute if entity @e[tag=ckr_utils_pool_area,tag=!tmp,limit=1] run function ckr_utils:guis/track_edit/append_pool
 execute if entity @e[tag=ckr_deco,tag=!tmp,limit=1] run function ckr_utils:guis/track_edit/append_deco
+
+# 用场上的标记重建列表，避免把上次加载的路线再写一遍
+data modify storage ckr_utils:io temp.marker_plates set value []
+execute as @e[tag=ckr_utils_track_marker,tag=!vp_instance] run function ckr_utils:guis/track_edit/save_button/append_marker
 tag @e[tag=tmp] remove tmp
 
 execute store success score temp_empty int if data storage ckr_utils:io temp{slope_plates:[],plane_plates:[],wall_plates:[],pool_plates:[],deco_plates:[]} \

@@ -1,18 +1,16 @@
 #ckr_utils:guis/track_edit/main
+# iframe:using_gui 每刻调用，执行者为编辑玩家
 
-data modify storage iframe:io inv set from entity @s Inventory
+execute store result score temp_cnt int if items entity @s hotbar.* *[minecraft:custom_data~{iframe_ui:1b}]
+execute if score temp_cnt int matches 9 run return run tag @s add iframe_update
+execute unless score temp_cnt int matches 8 run return run function ckr_utils:guis/track_edit/exit
+
+# 返回主界面时先画一次白线，以后每 12 刻刷新
+scoreboard players remove @s ckr_route_step 1
+execute if score @s ckr_route_step matches ..0 run function ckr_utils:guis/marker_edit/_render_lines
+
 data modify storage iframe:io sel set value {}
 data modify storage iframe:io sel set from entity @s SelectedItem
-
-# 检测GUI发生变动
-scoreboard players set update_gui int 0
-execute unless data storage iframe:io inv[{Slot:0b}].components."minecraft:custom_data"{button:0b} run scoreboard players set update_gui int 1
-execute unless data storage iframe:io inv[{Slot:1b}].components."minecraft:custom_data"{button:1b} run scoreboard players set update_gui int 1
-execute unless data storage iframe:io inv[{Slot:2b}].components."minecraft:custom_data"{button:2b} run scoreboard players set update_gui int 1
-execute unless data storage iframe:io inv[{Slot:3b}].components."minecraft:custom_data"{button:3b} run scoreboard players set update_gui int 1
-execute unless data storage iframe:io inv[{Slot:4b}].components."minecraft:custom_data"{button:4b} run scoreboard players set update_gui int 1
-execute unless data storage iframe:io inv[{Slot:5b}].components."minecraft:custom_data"{button:5b} run scoreboard players set update_gui int 1
-execute if score update_gui int matches 1 run function ckr_utils:guis/track_edit/items
 
 # 检测满4个斜面点
 execute store result score temp_cnt int if entity @e[tag=ckr_slope_point]
@@ -35,17 +33,19 @@ execute if score @s iframe_crc_state matches 1 \
 # 存储按钮
 execute if score @s iframe_crc_state matches 1 \
 	if data storage iframe:io sel.components."minecraft:custom_data"{button:4b} \
-	run function ckr_utils:guis/track_edit/save_button
+	run return run function ckr_utils:_save_track
 
 # 进入structure manager
 execute if score @s iframe_crc_state matches 1 \
 	if data storage iframe:io sel.components."minecraft:custom_data"{button:5b} \
 	run function ckr_utils:guis/track_edit/structure_manager
 
-# 退出GUI
+# 进入路线编辑器
 execute if score @s iframe_crc_state matches 1 \
+	if data storage iframe:io sel.components."minecraft:custom_data"{button:6b} \
+	run return run function ckr_utils:guis/track_edit/_enter_marker
+
+# 只认新按下的右键，从路线界面返回时松开右键不会退出
+execute if score @s iframe_crc_state matches 2 \
 	if data storage iframe:io sel.components."minecraft:custom_data"{button:8b} \
-	run return run function ckr_utils:guis/track_edit/exit
-execute unless data storage iframe:io inv[{Slot:8b}].\
-	components."minecraft:custom_data"{button:8b} \
 	run return run function ckr_utils:guis/track_edit/exit

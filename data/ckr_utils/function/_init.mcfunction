@@ -25,11 +25,14 @@ function ckr_utils:constructors/spawn_pools/init
 function ckr_utils:constructors/spawn_walls/init
 function ckr_utils:constructors/spawn_water/init
 function ckr_utils:constructors/spawn_decos/init
+function ckr_utils:constructors/spawn_markers/init
+function ckr_utils:guis/marker_edit/init
 function ckr_utils:custom_area/init
 function ckr_utils:strip_area/init
 function ckr_utils:water_area/init
 function ckr_utils:wall_area/init
 function ckr_utils:pool_area/init
+function ckr_utils:track_marker/init
 function ckr_utils:total_time/init
 
 execute if data storage ckr_utils:io air_init.done run return fail

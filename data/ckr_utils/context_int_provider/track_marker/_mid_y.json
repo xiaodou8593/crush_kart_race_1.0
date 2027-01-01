@@ -1,0 +1,34 @@
+{
+	"type": "add",
+	"inputs": [
+		{
+			"type": "score",
+			"target": {
+				"type": "context",
+				"target": "this"
+			},
+			"score": "start_y"
+		},
+		{
+			"type": "from_float",
+			"input": {
+				"type": "round",
+				"input": {
+					"type": "div",
+					"left": {
+						"type": "from_int",
+						"input": {
+							"type": "score",
+							"target": {
+								"type": "context",
+								"target": "this"
+							},
+							"score": "delta_y"
+						}
+					},
+					"right": 2
+				}
+			}
+		}
+	]
+}

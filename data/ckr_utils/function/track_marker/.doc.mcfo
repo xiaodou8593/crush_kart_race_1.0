@@ -1,0 +1,19 @@
+#ckr_utils:track_marker/doc.mcfo
+
+# 车辆从 A 开到 B。prefix_dist 是从赛道起点到 A 的最短路程，suffix_dist 是从 B 回到赛道起点的最短路程
+# 经过本段的最短一圈等于 prefix_dist 加本段长度再加 suffix_dist，不同支路的总里程可以不同
+_this:{
+	start:{
+		<start_x,int,1w>,
+		<start_y,int,1w>,
+		<start_z,int,1w>
+	},
+	end:{
+		<end_x,int,1w>,
+		<end_y,int,1w>,
+		<end_z,int,1w>
+	},
+	radius:<radius,int,1w>,
+	prefix_dist:<prefix_dist,int,1w>,
+	suffix_dist:<suffix_dist,int,1w>
+}

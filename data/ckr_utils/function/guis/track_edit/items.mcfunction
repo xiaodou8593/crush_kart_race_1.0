@@ -1,4 +1,5 @@
 #ckr_utils:guis/track_edit/items
+# ckr_utils:guis/track_edit/enter调用
 
 function iframe:player_space/_get
 
@@ -93,6 +94,20 @@ item replace entity @s hotbar.5 with minecraft:structure_block[\
 	minecraft:custom_data={\
 		iframe_ui:1b,\
 		button:5b\
+	},\
+	minecraft:consumable={\
+		consume_seconds:1024.0f\
+	}\
+]
+
+item replace entity @s hotbar.6 with minecraft:ender_eye[\
+	minecraft:custom_name={\
+		text:"route editor",\
+		color:"aqua"\
+	},\
+	minecraft:custom_data={\
+		iframe_ui:1b,\
+		button:6b\
 	},\
 	minecraft:consumable={\
 		consume_seconds:1024.0f\

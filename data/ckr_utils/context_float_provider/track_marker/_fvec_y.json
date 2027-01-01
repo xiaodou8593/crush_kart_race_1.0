@@ -1,0 +1,25 @@
+{
+	"type": "div",
+	"left": {
+		"type": "from_int",
+		"input": {
+			"type": "score",
+			"target": {
+				"type": "context",
+				"target": "this"
+			},
+			"score": "delta_y"
+		}
+	},
+	"right": {
+		"type": "from_int",
+		"input": {
+			"type": "score",
+			"target": {
+				"type": "context",
+				"target": "this"
+			},
+			"score": "seg_len"
+		}
+	}
+}
